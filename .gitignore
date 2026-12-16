@@ -1,0 +1,22 @@
+# .gitignore - file yang TIDAK boleh ikut diupload ke GitHub
+
+# Dokumen asli yang diupload user (data pribadi). Hanya .htaccess yang disimpan.
+/uploads/*
+!/uploads/.htaccess
+
+# Konfigurasi berisi password database. Salin config/db.example.php menjadi config/db.php.
+/config/db.php
+
+# Export database lama berisi data user asli
+/database/edms.sql
+
+# Foto asli (salinan kecilnya sudah ada di public/assets/img/swiss.jpg)
+/pict/
+
+# Program bantu dan file sementara
+/tools/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
